@@ -1,0 +1,32 @@
+
+email,label,category,priority
+"Please attend the urgent project meeting tomorrow at 10 AM",important,work,high
+"Your project submission deadline is today",important,education,high
+"Your interview is scheduled for tomorrow",important,work,high
+"Your assignment submission deadline is approaching",important,education,high
+"Please review the client report immediately",important,work,high
+"Your examination hall ticket is available",important,education,high
+"Your salary has been credited",important,work,medium
+"Please confirm your attendance for the meeting",important,work,medium
+"Your college fee payment is pending",important,education,medium
+"Your friend has invited you to a birthday party",normal,personal,low
+"Let's meet for dinner this weekend",normal,personal,low
+"Here are the photos from our vacation",normal,personal,low
+"Thank you for your message",normal,personal,low
+"Your monthly newsletter is available",normal,personal,low
+"Here are the class notes from yesterday",normal,education,medium
+"Today's lecture covered machine learning basics",normal,education,medium
+"Your library book is due next week",normal,education,medium
+"Here is the weekly team update",normal,work,medium
+"Please find the meeting notes attached",normal,work,medium
+"Your order has been shipped",normal,personal,low
+"Congratulations you won a free prize click here",spam,personal,low
+"Claim your free gift card now",spam,personal,low
+"Urgent you have won a lottery send your bank details",spam,personal,low
+"Click this link to earn money instantly",spam,personal,low
+"Get rich quickly with this secret investment",spam,personal,low
+"Free iPhone offer claim your reward now",spam,personal,low
+"Your account is selected for a free cash prize",spam,personal,low
+"Congratulations you are our lucky winner",spam,personal,low
+"Download this suspicious attachment to claim reward",spam,personal,low
+"Send your password to verify your account",spam,personal,low
